@@ -494,6 +494,16 @@ export default function CredentialSections({
               className="link-button"
               type="button"
               onClick={() => {
+                void beginTotpEnrollment()
+              }}
+              disabled={loading}
+            >
+              {t('credentials.enrollTotp')}
+            </button>
+            <button
+              className="link-button"
+              type="button"
+              onClick={() => {
                 void removePrimaryCredential()
               }}
               disabled={loading}
